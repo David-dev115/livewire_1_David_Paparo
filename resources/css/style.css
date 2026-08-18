@@ -13,3 +13,17 @@
     min-height: 400px;
     padding: 50px 0;
 }
+
+/* .calculator-btn {
+    width: 60px;
+    height: 45px;
+    padding: 0;
+} */
+
+.calculator-btn {
+    width: 60px;
+    height: 45px;
+    padding: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
